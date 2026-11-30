@@ -96,12 +96,12 @@ En esta clase se presenta la materia, en cuanto al contenido temático, los mét
 		<td>Fecha</td> <td>Horas</td> <td>Clase</td> <td>Semana</td> <td>Actividades</td>
 	</tr>
 	<tr>
-		<td rowspan="2">14/12/2026</td> <td rowspan="2"></td> <td rowspan="2"></td> <td rowspan="10">3</td> <td rowspan="2">FESTIVO</td>
+		<td rowspan="2">14/12/2026</td> <td rowspan="2"></td> <td rowspan="2"></td> <td rowspan="10">3</td> <td rowspan="10">Desarrollo y/o entrega de laboratorios y proyecto</td>
 	</tr>
 	<tr>
 	</tr>
 	<tr>
-		<td rowspan="2">15/12/2026</td> <td>2</td> <td>19</td> <td rowspan="8">Desarrollo y/o entrega de laboratorios y proyecto</td>
+		<td rowspan="2">15/12/2026</td> <td>2</td> <td>19</td>
 	</tr>
 	<tr>
 		<td>2</td> <td>20</td>
@@ -136,10 +136,10 @@ En esta clase se presenta la materia, en cuanto al contenido temático, los mét
 		<td>Quices</td>	<td>10%</td> <td>Dos por semana</td> <td rowspan="3">Presencial</td>
 	</tr>
 	<tr>
-		<td>Laboratorios y/o talleres</td> <td>40%</td> <td>10/07/2026<br>14/07/2026<br>17/07/2026</td>
+		<td>Laboratorios y/o talleres</td> <td>40%</td> <td>04/12/2026<br>09/12/2026<br>15/12/2026</td>
 	</tr>
     <tr>
-		<td>Proyecto</td> <td>50%</td> <td>23/07/2026</td>
+		<td>Proyecto</td> <td>50%</td> <td>18/12/2026</td>
 	</tr>
 </table>
 
