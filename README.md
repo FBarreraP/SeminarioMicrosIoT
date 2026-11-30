@@ -107,53 +107,22 @@ En esta clase se presenta la materia, en cuanto al contenido temático, los mét
 		<td>2</td> <td>20</td>
 	</tr><!--Finalización de clases-->
 	<tr>
-		<td rowspan="2">16/07/2026</td> <td>2</td> <td>21</td>
+		<td rowspan="2">16/12/2026</td> <td>2</td> <td>21</td>
 	</tr>
     <tr>
 		<td>2</td> <td>22</td>
 	</tr>
     <tr>
-		<td rowspan="2">17/07/2026</td> <td>2</td> <td>23</td>
+		<td rowspan="2">17/12/2026</td> <td>2</td> <td>23</td>
 	</tr>
     <tr>
 		<td>2</td> <td>24</td>
 	</tr>
     <tr>
-		<td rowspan="2">18/07/2026</td> <td>2</td> <td>25</td>
+		<td rowspan="2">18/12/2026</td> <td>2</td> <td>25</td>
 	</tr>
     <tr>
 		<td>2</td> <td>26</td>
-	</tr>
-</table>
-
-<h4>Cuarta semana</h4>
-
-<table>
-	<tr>
-		<td>Fecha</td> <td>Horas</td> <td>Clase</td> <td>Semana</td> <td>Actividades</td>
-	</tr>
-	<tr>
-		<td rowspan="2">20/07/2026</td> <td rowspan="2"></td> <td rowspan="2"></td> <td rowspan="10">4</td> <td rowspan="2">FESTIVO</td>
-	</tr>
-	<tr>
-	</tr>
-	<tr>
-		<td rowspan="2">21/07/2026</td> <td>2</td> <td>27</td> <td rowspan="8">Desarrollo y/o entrega de laboratorios y proyecto</td>
-	</tr>
-	<tr>
-		<td>2</td> <td>28</td>
-	</tr><!--Finalización de clases-->
-	<tr>
-		<td rowspan="2">22/07/2026</td> <td>2</td> <td>29</td>
-	</tr>
-    <tr>
-		<td>2</td> <td>30</td>
-	</tr>
-    <tr>
-		<td rowspan="2">23/07/2026</td> <td>2</td> <td>31</td>
-	</tr>
-    <tr>
-		<td>2</td> <td>32</td>
 	</tr>
 </table>
 
