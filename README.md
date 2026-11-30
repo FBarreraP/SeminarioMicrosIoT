@@ -20,7 +20,7 @@ En esta clase se presenta la materia, en cuanto al contenido temático, los mét
 		<td>Fecha</td> <td>Horas</td> <td>Clase</td> <td>Semana</td> <td>Actividades</td>
 	</tr>
 	<tr>
-		<td rowspan="2">30/11/2026</td> <td>2</td> <td>1</td> <td rowspan="8"></td> <td>Presentación del seminario</td>
+		<td rowspan="2">30/11/2026</td> <td>2</td> <td>1</td> <td rowspan="10">1</td> <td>Presentación del seminario</td>
 	</tr>
     <tr>
 		<td>2</td> <td>2</td>  <td>Introducción PIC 18F45K22</td>
@@ -58,7 +58,7 @@ En esta clase se presenta la materia, en cuanto al contenido temático, los mét
 		<td>Fecha</td> <td>Horas</td> <td>Clase</td> <td>Semana</td> <td>Actividades</td>
 	</tr>
 	<tr>
-		<td rowspan="2">07/12/2026</td> <td>2</td> <td>11</td> <td rowspan="2">Desarrollo y/o entrega de laboratorios y proyecto</td>
+		<td rowspan="2">07/12/2026</td> <td>2</td> <td>11</td> <td rowspan="10">2</td> <td rowspan="2">Desarrollo y/o entrega de laboratorios y proyecto</td>
 	</tr>
     <tr>
 		<td>2</td> <td>12</td>
@@ -70,7 +70,7 @@ En esta clase se presenta la materia, en cuanto al contenido temático, los mét
 		<td>2</td> <td>14</td>
 	</tr>
 	<tr>
-		<td rowspan="2">09/12/2026</td> <td >2</td> <td>15</td> <td rowspan="10">2</td> <td rowspan="10">Desarrollo y/o entrega de laboratorios y proyecto</td>
+		<td rowspan="2">09/12/2026</td> <td >2</td> <td>15</td> <td rowspan="10">Desarrollo y/o entrega de laboratorios y proyecto</td>
 	</tr>
     <tr>
 		<td>2</td> <td>16</td>
